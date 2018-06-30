@@ -31,7 +31,7 @@ It is extremely important that you do not change anything that is not wrapped in
 
 Make sure to replace all the data tags with the correct information about the plant. For example, replace `water: <WATER PREFERENCE>` with `water: infrequently`. Make sure to use capital letters where appropriate (such as the Latin name). If a certain data tag does not apply to the plant, leave it blank, but remove the boilerplate `< >` text (so `sun: <SUN PREFERENCE>` becomes just `sun: `). If it is not clear what one of the data tags is for, view other plants to see what each tag means.
 
-Replace the `<FURTHER DESCRIPTION HERE>` text with your own words, describing the plant. Avoid reexplaining facts already covered by the data above, and instead consider including how-to-care-for guides, interesting facts, or more detailed descriptions. To include links, headers, lists, or styled text, use the [standard markdown link syntax](https://help.ghost.org/article/4-markdown-guide).
+Replace the `<FURTHER DESCRIPTION HERE>` text with your own words, describing the plant. Avoid re-explaining facts already covered by the data above, and instead consider including how-to-care-for guides, interesting facts, or more detailed descriptions. To include links, headers, lists, or styled text, use the [standard markdown syntax](https://help.ghost.org/article/4-markdown-guide).
 
 
 | Result | Syntax  |
