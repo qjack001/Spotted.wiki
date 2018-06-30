@@ -1,0 +1,1 @@
+Blog posts are not currently supported.
