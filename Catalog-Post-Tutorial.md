@@ -2,7 +2,7 @@ A catalog post is a post that will appear in the [catalog section](https://qjack
 
 ## 📝 Writing your own
 
-To write your own post, begin by opening a text editor and creating a new markdown (`.md`) file. This file should be named with the date first (using the [international standard](https://en.wikipedia.org/wiki/ISO_8601)), followed by the title of the post (the plant's common name). Use spaces to separate words, for example: `2018-06-18-Birds-Nest-Fern.md`.
+To write your own post, begin by opening a text editor and creating a new markdown (`.md`) file. This file should be named with the date first (using the [international standard](https://en.wikipedia.org/wiki/ISO_8601)), followed by the title of the post (the plant's common name). Use dashes to separate words, for example: `2018-06-18-Birds-Nest-Fern.md`.
 
 
 Next, copy the following template into the file.
