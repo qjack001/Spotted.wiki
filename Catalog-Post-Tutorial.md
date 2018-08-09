@@ -50,4 +50,4 @@ At the top of the page, a large (usually watercolor) image of the plant is displ
 
 ## 💻 Uploading to Github
 
-Place the finished `.md` file into the `_posts` folder, and the corresponding image into the `images` folder. This can be done via the Github Desktop client, or by uploading the files directly on the Github page. **Remember to commit, and push these changes**. It may take about a minute for the website to update with your post.
+Place the finished `.md` file into the `catalog/_posts` folder, and the corresponding image into the `images` folder. This can be done via the Github Desktop client, or by uploading the files directly on the Github page. **Remember to commit, and push these changes**. It may take about a minute for the website to update with your post.
